@@ -15,6 +15,34 @@ Licenses can be obtained by joining the Quanta channel through the Gunbot telegr
 ### How can I configure the trade limit to match my investment preferences?
 Adjust the `TRADE_LIMIT` parameter within the basic strategy settings to set the amount of the base asset you wish to allocate per trade. This helps manage risk and customise the trading size according to your investment strategy.
 
+### How much capital should I use as the trade limit?
+This is a difficult question to answer because the ideal trade limit depends on your trading style, goals, risk tolerance, and market conditions. However, understanding your trading persona and backtesting starSignal with realistic settings can help you identify the optimal trade limit while managing drawdowns effectively.
+
+The best approach is to **backtest starSignal** over a representative period of historical data to evaluate how different trade limits impact performance, drawdown, and risk. By understanding the algorithm’s behaviour in various market conditions, you can set a trade limit that aligns with your financial goals and trading persona.
+
+Below is a persona-based guide to help you determine a starting point for setting your trade limit. Each persona's approach reflects the risk and capital allocation strategy that best suits their trading style:
+
+
+#### **Scalper**  
+- **Suggested Trade Limit**: 0.5% to 0.8% of total capital per trade.  
+- **Why**: Scalping focuses on frequent, small trades with narrow profit margins, which means overexposure can quickly lead to losses if the market turns against you.  
+- **Recommendation**: Backtest with 0.5% to 0.8% trade limits to assess how small positions perform under high-frequency trading conditions. Monitor drawdowns carefully, as scalping can accumulate losses rapidly if left unchecked.  
+
+#### **Day Trader**  
+- **Suggested Trade Limit**: 1% to 2% of total capital per trade.  
+- **Why**: Day trading balances trade frequency and profitability, allowing slightly larger trade sizes than scalping while maintaining reasonable risk exposure.  
+- **Recommendation**: Backtest with 1% trade limits to start, and gradually increase towards 2% as you gain confidence in the algorithm's ability to handle intraday market trends. Pay attention to drawdowns during volatile market conditions.  
+
+#### **Swing Trader**  
+- **Suggested Trade Limit**: 2% to 3% of total capital per trade.  
+- **Why**: Swing trading targets larger price movements over several days, allowing for higher trade limits due to fewer trades and longer holding periods.  
+- **Recommendation**: Backtest with 2% trade limits to see how starSignal performs in trending markets. Evaluate drawdown periods to ensure the larger trade sizes do not overly expose your portfolio during extended drawdowns.  
+
+#### **Position Trader**  
+- **Suggested Trade Limit**: 3% to 5% of total capital per trade.  
+- **Why**: Position trading aims for long-term trends with fewer trades, so larger trade sizes can be justified to maximise profits over time.  
+- **Recommendation**: Backtest with 3% trade limits first, then increase toward 5% if your backtesting results show manageable drawdowns. Use this strategy in strong trending markets to capitalise on sustained price movements. 
+
 ### What are the different trading personas?
 Trading persona's are [documented here](https://github.com/quantatrading/Quanta-starSignal/wiki/How-starSignal-Works#understanding-trading-personas)
 
