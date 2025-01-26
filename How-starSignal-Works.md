@@ -2,7 +2,7 @@
 
 Welcome to Quanta starSignal. This guide aims to detail the key features and settings of starSignal, ensuring even those new to trading can understand and effectively use the algorithm.
 
-## Managing Risk with Safety Settings - The Trader is the ultimate safety
+## Managing Risk with Safety Settings - The Trader is the Ultimate Safety
 
 Trading requires careful planning, responsibility, and an understanding of the associated risks. While tools like Quanta's algorithms are designed to assist your trading, they do not guarantee specific results. **Past performance is not indicative of future outcomes**, and trading involves significant risk, including the potential loss of all invested capital. Technical issues such as software bugs, API errors, hardware failures, or downtime in third-party platforms and exchanges may also impact performance. Traders must be aware that these dependencies, including data accuracy and latency, are beyond Quanta’s control.
 
@@ -25,21 +25,15 @@ The algorithm identifies buy signals by assessing **oversold conditions** and pr
 
 Additional factors like market depth, order book analysis, and capital allocation are also integrated to refine buy signals. These ensure that buying occurs not just at a "good price" but within a risk-managed framework, accounting for factors like available capital and current market trends.
 
----
-
 ### **Sell Signal Framework**
 Sell signals are derived using a combination of **overbought conditions**, profit targets, and market volatility. The algorithm continuously monitors the relationship between the current price and the break-even cost to determine when selling is profitable. Additionally, dynamic profit-taking models ensure that gains are secured without missing opportunities for further upward movement.
 
 The sell decision-making process also incorporates risk management metrics, such as stop-loss and partial sell mechanisms, to protect against sudden price reversals. This ensures that even in volatile markets, the algorithm can adapt and maximise realised profits while minimising exposure.
 
----
-
 ### **High-Level Methodology**
 1. **Signal Scoring**: The algorithm scores potential buy and sell conditions based on a weighted combination of models and market variables. This scoring system ensures that signals are generated only when multiple conditions align, increasing reliability.
 2. **Trend Confirmation**: Before executing a trade, the algorithm evaluates market trends to confirm the validity of the signal. This involves analysing longer-term price movements to avoid reacting to short-term fluctuations or false signals.
 3. **Dynamic Adjustments**: The algorithm dynamically adjusts its thresholds for buy and sell signals based on real-time market conditions. For example, it may raise profit targets during periods of high volatility or lower risk tolerance in uncertain markets.
-
----
 
 ### **Why This Matters**
 By basing its trading logic on mathematical and statistical principles, the algorithm reduces the impact of emotions and biases in trading. It provides a systematic, repeatable approach that can adapt to various market conditions, ensuring traders benefit from data-driven decision-making. The maths behind buy and sell signals is what makes Quanta's algorithm a powerful tool for achieving consistent, risk-adjusted returns.
