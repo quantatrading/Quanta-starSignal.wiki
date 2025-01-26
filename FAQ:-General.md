@@ -58,19 +58,3 @@ Features can be requested by completing the `Feature Request` [report](https://g
 
 ### How do I raise a bug fix?
 Bug fixes can be raised by completing the `Bug Report` [report](https://github.com/quantatrading/Quanta-starSignal/issues/new/choose). Bug reports must contain a concise description of what the observed problem is and must also contain a safeconfig, state file (both state.json and starSignal-state.json) and logs (pm2 or whatever your favourite log capture is). **Bug reports raised without supporting information will not be progressed.**
-
-## Legal and Regulatory
-
-### Is Quanta starSignal compliant with cryptocurrency trading regulations?
-While Quanta starSignal provides a method for trading, compliance with local laws and regulations is the responsibility of the user. It's crucial to understand and adhere to the legal frameworks governing cryptocurrency trading in your jurisdiction.
-
-### How do I ensure my trading activity is secure?
-- Use strong, unique passwords for all trading-related accounts.
-- Enable two-factor authentication (2FA) on your exchange and trading accounts.
-- Regularly update Gunbot and your operating system to receive the latest security enhancements.
-- Be cautious with API key permissions; restrict them to trading only, without withdrawal rights.
-
-## Additional Resources
-
-### Where can I find tutorials or user guides for Quanta starSignal?
-Comprehensive resources, including step-by-step tutorials and user guides, are available on the Quanta starSignal [wiki page](https://github.com/quantatrading/Quanta-starSignal/wiki).
