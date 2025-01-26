@@ -26,7 +26,7 @@ Below is a persona-based guide to help you determine a starting point for settin
 #### **Scalper**  
 - **Suggested Trade Limit**: 0.5% to 0.8% of total capital per trade.  
 - **Why**: Scalping focuses on frequent, small trades with narrow profit margins, which means overexposure can quickly lead to losses if the market turns against you.  
-- **Recommendation**: Backtest with 0.5% to 0.8% trade limits to assess how small positions perform under high-frequency trading conditions. Monitor drawdowns carefully, as scalping can accumulate losses rapidly if left unchecked.  
+- **Recommendation**: Backtest with 0.5% to 0.8% trade limits to assess how small positions perform under high-frequency trading conditions. Monitor drawdowns carefully, as scalping can accumulate rapidly.  
 
 #### **Day Trader**  
 - **Suggested Trade Limit**: 1% to 2% of total capital per trade.  
