@@ -8,14 +8,7 @@ Welcome to the comprehensive FAQ section for Quanta starSignal. This section aim
 Quanta starSignal is an advanced cryptocurrency trading algorithm designed to optimise trading through automation and detailed technical analysis, suitable for novice traders.
 
 ### How do I obtain a Quanta starSignal license?
-Licenses can be obtained by joining the Quanta channel through the Gunbot telegram group. There, you can also engage with a community of traders, get real-time assistance and share trading parameters with other Quanta starSignal users.
-
-### What are the prerequisites for running Quanta starSignal?
-You will need:
-- A computer or VPS/VDS with Windows 10/11, macOS, or Linux.
-- A stable internet connection.
-- An exchange account on a platform supported by Gunbot with API trading enabled.
-- Basic knowledge of cryptocurrency trading and risk management.
+Licenses can be obtained by joining the Quanta channel through the Gunbot telegram group. There, you can also engage with a community of traders, get real-time assistance and share trading parameters with other Quanta starSignal users. Detailed information is available [here](https://github.com/quantatrading/Quanta-starSignal/wiki/Getting-Started#obtaining-an-starsignal-licence).
 
 ## Configuration and Customisation
 
@@ -23,34 +16,15 @@ You will need:
 Adjust the `TRADE_LIMIT` parameter within the basic strategy settings to set the amount of the base asset you wish to allocate per trade. This helps manage risk and customise the trading size according to your investment strategy.
 
 ### What are the different trading personas?
-- **Scalper**
-
-  - The scalper persona is for those who thrive on fast-paced, high-frequency trading. With a PERIOD of 1, the algorithm reacts to the smallest market fluctuations, designed for traders who want to maximise opportunities from short, sharp price movements. If you’re someone who prefers to stay actively engaged and is comfortable with rapid decisions, scalping is your style. It’s built for precision and speed, where each trade captures quick profits while minimising exposure.
-
-- **Day Trader**
-
-  - The day trader persona is ideal for those who want a more balanced approach to trading. With a PERIOD of 5, the algorithm extends its focus to broader market activity, allowing for a slightly steadier rhythm of trades. This is suited to traders who don’t want to act on every small fluctuation but still wish to capture meaningful opportunities as they emerge. If you value a mix of activity and structure, the day trader persona provides a reliable pace that aligns with intraday trends.
-
-- **Swing Trader**
-
-  - Swing traders prefer to let their trades play out over a slightly longer horizon. With a PERIOD of 15, the algorithm becomes more deliberate, taking into account patterns that require a touch more patience to develop. This persona is well-suited for traders who don’t mind waiting for clearer signals and want to reduce overtrading by focusing on stronger, more decisive movements in the market. It’s a great option for those who want to trade less frequently but with greater confidence.
-
-- **Position Trader**
-
-  - The position trader persona caters to those who are methodical and calculated in their approach. With a PERIOD of 60, the algorithm takes the most measured stance, carefully evaluating market conditions before acting. This persona is perfect for traders who prioritise thoughtful decision-making and want to minimise noise from frequent changes in the market. It’s best for those who prefer to let the algorithm work in a more conservative, steady manner, focusing on maximising impact with fewer trades.
+Trading persona's are [documented here](https://github.com/quantatrading/Quanta-starSignal/wiki/How-starSignal-Works#understanding-trading-personas)
 
 ### Can I start Quanta starSignal with only quote balance?
-You can, but you must set `BOUGHT_PRICE` as an override on your trading pair so starSignal knows the price the quote was acquired at AND you must start with a new state file with `IGNORE_TRADES_BEFORE` set.
-
-For example: I have 10 SOL with an average buy price of $150 - `BOUGHT_PRICE: 150,` must be set in your overrides before you start trading. `BOUGHT_PRICE` will automatically be disabled as soon as a valid price is available at the exchange. The trading pair state file must be removed after `IGNORE_TRADES_BEFORE`. You can do this by setting `IGNORE_TRADES_BEFORE`, stopping Gunbot core process and removing the pair state file from the root/json and root/json/backup directory.
+It is best that you manage your quote balance before starting starSignal. Quanta starSignal should start with base balance only as it creates a wide ranging price averageing over time.
 
 ## Safety Features
 
 ### What is the impact of enabling Trend Protection?
-Enabling `TREND_PROTECTION` helps prevent purchasing during a bearish trend, which can protect against significant losses during market downturns. It's especially useful in volatile markets.
-
-![Example of `TREND_PROTECTION` protecting capital during a bearish trend](https://github.com/quantatrading/Quanta-starSignal/assets/3750100/e7d2cc5c-dafd-485b-98c3-fc9607dcafd0)
-**Practical example of `TREND_PROTECTION` protecting capital during a bearish trend.**
+Enabling `TREND_PROTECTION` helps prevent purchasing during a bearish trend, which can protect against significant losses during market downturns. It's especially useful in volatile markets. This means that no buy orders will be placed if active and price is in a macro down trend. Sell orders will continue to be posted at profitable opportunities.
 
 ## Performance and Troubleshooting
 
@@ -62,7 +36,10 @@ Check the following:
 - Check your console logs for any exchange returns which typically contain codes or descriptions of why the exchange did not post your order - you can search or grep for `Posting`.
 
 ![image](https://github.com/user-attachments/assets/556aad51-c0b4-416d-a68b-d35f90f14419)
-**Example of PM2 logs where `Posting` was searched for to see starSignal posting the order and the exchange returning a descriptive error.**
+**Example of PM2 logs where `Posting` was searched for in a different strategy posting the order and the exchange returning a descriptive error.**
+
+### Partial sell orders are not being posted?
+Ensure that your trade limit is correct against the minimum notional transaction size in your exchange. More information [here](https://github.com/quantatrading/Quanta-starSignal/wiki/Configuration#basic-strategy-settings).
 
 ### What should I do if refresh speed is slow?
 Cycle speed is complex and depends on variables such as how many pairs you are trading, how much order history do you have, what exchange delay and rate limit are you running.
@@ -96,6 +73,4 @@ While Quanta starSignal provides a method for trading, compliance with local law
 ## Additional Resources
 
 ### Where can I find tutorials or user guides for Quanta starSignal?
-Comprehensive resources, including step-by-step tutorials and user guides, are available on the Quanta starSignal [wiki page](https://github.com/quantatrading/Quanta-starSignal/wiki). Additionally, tutorial videos and community support can be accessed through the Quanta Telegram channel.
-
-We hope this FAQ provides you with the clarity and support needed to enhance your trading experience with Quanta starSignal. For further assistance, do not hesitate to reach out to the community or check the detailed documentation available online.
+Comprehensive resources, including step-by-step tutorials and user guides, are available on the Quanta starSignal [wiki page](https://github.com/quantatrading/Quanta-starSignal/wiki).
