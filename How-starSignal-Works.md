@@ -112,3 +112,32 @@ Beyond the core trading functions, starSignal provides additional settings to pe
 **Example of verbose logging, outputting detailed information in console for headless operation or diagnostics.**
 
 By configuring these settings, traders can customise their trading experience to align perfectly with their financial goals, risk tolerance, and market conditions. This flexibility makes Quanta starSignal a powerful tool in your trading kit, enabling both novice and experienced traders to navigate the complexities of cryptocurrency markets with greater confidence and control.
+
+
+
+# Quanta starSignal
+## Quick Links
+- [Home](https://github.com/quantatrading/Quanta-starSignal/wiki)
+- [Getting Started](https://github.com/quantatrading/Quanta-starSignal/wiki/Getting-Started)
+- [How starSignal Works](https://github.com/quantatrading/Quanta-starSignal/wiki/How-starSignal-Works)
+
+## Detailed Resources
+- [Configuring starSignal](https://github.com/quantatrading/Quanta-starSignal/wiki/Configuration)
+- [Tuning starSignal](https://github.com/quantatrading/Quanta-starSignal/wiki/Algorithm-Tuning)
+- [starSignal Metrics](https://github.com/quantatrading/Quanta-starSignal/wiki/Algorithm-Metrics)
+
+## Issues & Work In Progress
+- [Raise Issue or Feature](https://github.com/quantatrading/Quanta-starSignal/issues)
+- [View Work In Progress](https://github.com/users/quantatrading/projects/2)
+
+## FAQ & Terms
+- [General FAQ](https://github.com/quantatrading/Quanta-starSignal/wiki/FAQ:-General)
+- [Terms](https://github.com/quantatrading/Quanta-starSignal/wiki/Terms)
+
+## Gunbot Trading Platform
+- [Gunbot](https://www.gunbot.com)
+- [Documentation](https://www.gunbot.com/support/docs/)
+
+## Coming Soon
+- [TradingView Backtesting](https://github.com/quantatrading/Quanta-starSignal/wiki/TradingView-Backtesting)
+- [Algorithm Visualisation](https://github.com/quantatrading/Quanta-starSignal/wiki/Algorithm-Visualisation)

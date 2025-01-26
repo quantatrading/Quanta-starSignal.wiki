@@ -17,8 +17,7 @@ Before you can start using starSignal, ensure that you meet the following prereq
 If you have the prerequisites in place, you need to obtain an starSignal licence. Licenses are currently in pre-ordercan only be purchased through the Gunbot platform. Follow these steps to get started with starSignal:
 
 1. **Purchase your license**
-   To discuss licenses and purchasing - [message me on Telegram](https://t.me/FlightCommander)
-   I will never message you first, if you receive a message from me, its not me, its a scammer.
+   To discuss licenses and purchasing - [message me on Telegram](https://t.me/FlightCommander). I will never message you first, if you receive a message from me, its not me, its a scammer.
 
 2. **After Purchasing the Licence**:
    Send me the txid of the transaction and I'll allocate your starSignal license.
