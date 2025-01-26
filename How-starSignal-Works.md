@@ -82,16 +82,6 @@ Quanta starSignal offers four distinct **TRADE_TYPES** that adapt the algorithm 
 
 ---
 
-### **Context and Selection**
-- **PERIOD**: The key variable, `PERIOD`, defines how much historical market data the algorithm uses to evaluate trends. Shorter periods are highly reactive and best for short-term trading, while longer periods are more deliberate, focusing on long-term trends.
-- **Trade Frequency**: Scalper and Day Trader are suitable for frequent trading, while Swing and Position Trader focus on fewer but potentially more profitable trades.
-- **Market Fit**: 
-  - **Scalper** thrives in volatile, fast-moving markets.
-  - **Day Trader** and **Swing Trader** are versatile across most conditions.
-  - **Position Trader** excels in stable, trending markets.
-
-Choosing the right **TRADE_TYPE** depends on your trading goals, market conditions, and how much time you can dedicate to monitoring the strategy.
-
 ## Profit Taking
 
 starSignal uses statisitical measurement to create profit floors for both partial and full sells. This removed the arbitraty x% above break even and aligns targets to actual market performance increasing statistical edge of closing the position in profit at the right time
