@@ -14,7 +14,7 @@ Calculating your Trade Limit is explained the the [FAQ's](https://github.com/qua
   - **Purpose**: Specifies the amount of the base asset to be used on each trade, allowing traders to control the size of their positions.
   - **Impact**: Adjusting the trade limit affects the capital allocation per trade, influencing the potential profit or loss per transaction. Higher limits allow for larger positions but increase risk exposure, while lower limits reduce risk but may limit profit potential.
 
-- **Trading Type (`TRADE_STYLE`) - Default: swingTrader**
+- **Trading Type (`TRADE_STYLE`) - Default: dayTrader**
   - **Purpose**: Defines the trading style, with options including scalper, day trader, swing trader, and position trader.
   - **Impact**: The chosen style dictates the frequency and nature of trades. For example, scalpers benefit from rapid signals and smaller profits, while position traders focus on fewer trades with larger potential gains.
 
