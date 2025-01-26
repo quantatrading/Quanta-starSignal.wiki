@@ -27,7 +27,7 @@ If you have the prerequisites in place, you need to obtain an starSignal licence
 
 ## Setting Up starSignal
 
-Once you have your licence active, setting up starSignal involves a few straightforward steps:
+Once you have your licence active, setting up starSignal involves a few straightforward steps but first ensure you are running at least `Gunbot v29.8.4_beta` which supports the first version of Quanta starSignal
 
 1. **Gunbot User Interface**:
    Navigate to Trading Settings in the Gunbot user interface.
