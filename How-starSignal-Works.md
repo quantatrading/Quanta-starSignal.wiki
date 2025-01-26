@@ -93,8 +93,3 @@ Beyond the core trading functions, starSignal provides additional settings to pe
 - **Enable/Disable Trades (`BUY_ENABLED` and `SELL_ENABLED`)**: Sometimes, you might want to pause buying or selling; toggling these lets you do that without altering your other settings.
 
 - **Verbose and Charting (`VERBOSE` and `DISPLAY_CHART_SHAPES`)**: Turning on Verbose Mode gives you a detailed play-by-play of the trading algorithm’s decisions, great for learning or troubleshooting. Displaying Chart Shapes can visually map out trading signals directly on the charts, enhancing your understanding of the strategy's actions.
-
-![Verbose logging](https://github.com/quantatrading/Quanta-starSignal/assets/3750100/6933516d-4ca7-4fda-8ae6-39ac195c55b3)
-**Example of verbose logging, outputting detailed information in console for headless operation or diagnostics.**
-
-By configuring these settings, traders can customise their trading experience to align perfectly with their financial goals, risk tolerance, and market conditions. This flexibility makes Quanta starSignal a powerful tool in your trading kit, enabling both novice and experienced traders to navigate the complexities of cryptocurrency markets with greater confidence and control.
