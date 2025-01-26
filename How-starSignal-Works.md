@@ -38,11 +38,11 @@ The sell decision-making process also incorporates risk management metrics, such
 ### **Why This Methodology Matters**
 By basing its trading logic on mathematical and statistical principles, the algorithm reduces the impact of emotions and biases in trading. It provides a systematic, repeatable approach that can adapt to various market conditions, ensuring traders benefit from data-driven decision-making. The maths behind buy and sell signals is what makes Quanta's algorithm a powerful tool for achieving consistent, risk-adjusted returns.
 
-## Understanding Trading Personas
+## Understanding Trading Persona's
 
-Every trader approaches the digital currency market with unique goals, risk tolerance, and wallet balance. **Trading Personas** are essential for aligning a strategy with these individual characteristics, ensuring the approach fits the trader's style and preferences. Whether you're aiming for quick profits, steady daily returns, or long-term growth, your trading persona influences the decisions you make and the tools you use. 
+Every trader approaches the digital currency market with unique goals, risk tolerance, and wallet balance. **Trading Personas** are essential for aligning a strategy with these individual characteristics, ensuring the approach fits the trader's style and preferences. Whether you're aiming for quick profits, steady daily returns, or long-term growth, your trading persona influences the decisions you make and the tools you use. Timecales in algorithmic periods very different to trading timeframes in traditional trading methodologies as and such, starSignal focuses on algorithmic timeframes.
 
-By identifying your trading persona, you can select the most effective trading style—whether it's the rapid precision of a Scalper, the balanced approach of a Day Trader, the patience of a Swing Trader, or the long-term focus of a Position Trader. Understanding these personas helps optimise the algorithm’s settings, ensuring your strategy aligns with your financial goals and market behaviour. 
+By identifying your trading persona, you can select the most effective trading style—whether it's the rapid precision of a Scalper, the balanced approach of a Day Trader, the patience of a Swing Trader, or the long-term focus of a Position Trader. Understanding these personas helps optimise the algorithm’s settings, ensuring your strategy aligns with your financial goals and market behaviour.
 
 Quanta starSignal offers four distinct **TRADE_TYPES** that adapt the algorithm to suit different trading styles. Each type focuses on a unique trading timeframe and trading approach, allowing traders to align the strategy with their goals and market conditions.
 
@@ -71,7 +71,7 @@ Quanta starSignal offers four distinct **TRADE_TYPES** that adapt the algorithm 
 
 ### **4. Position Trader**
 - **What it is**: A long-term strategy designed to capture major trends over weeks or months.
-- **How it works**: The algorithm operates on the longest timeframe (`PERIOD: 60`), focusing on big-picture market movements. This approach avoids reacting to minor fluctuations, aiming to maximise gains from sustained trends.
+- **How it works**: The algorithm operates on the longer algorithmic timeframe (`PERIOD: 60`), focusing on big-picture market movements. This approach avoids reacting to minor fluctuations, aiming to maximise gains from sustained trends.
 - **Impact on performance**: Position Trader trades infrequently, making it less active but highly focused on capturing significant profits over time. It is ideal for markets with strong, consistent trends and for traders who prioritise long-term growth over frequent activity.
 
 ---
