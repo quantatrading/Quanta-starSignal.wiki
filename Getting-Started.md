@@ -36,7 +36,7 @@ Once you have your licence active, setting up starSignal involves a few straight
    Select the exchange and the trading pairs you wish to trade.
 
 3. **Configure Strategies**:
-   On this screen, click on the strategy dropdown and select `quanta_starSignal`.
+   On this screen, click on the strategy dropdown and select `quanta_starsignal`.
 
 4. **Configure starSignal**:
    Configure your [trading parameters](https://github.com/quantatrading/Quanta-starSignal/wiki/Configuration).
