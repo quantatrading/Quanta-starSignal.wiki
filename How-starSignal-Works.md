@@ -35,7 +35,7 @@ The sell decision-making process also incorporates risk management metrics, such
 2. **Trend Confirmation**: Before executing a trade, the algorithm evaluates market trends to confirm the validity of the signal. This involves analysing longer-term price movements to avoid reacting to short-term fluctuations or false signals.
 3. **Dynamic Adjustments**: The algorithm dynamically adjusts its thresholds for buy and sell signals based on real-time market conditions. For example, it may raise profit targets during periods of high volatility or lower risk tolerance in uncertain markets.
 
-### **Why This Matters**
+### **Why This Methodology Matters**
 By basing its trading logic on mathematical and statistical principles, the algorithm reduces the impact of emotions and biases in trading. It provides a systematic, repeatable approach that can adapt to various market conditions, ensuring traders benefit from data-driven decision-making. The maths behind buy and sell signals is what makes Quanta's algorithm a powerful tool for achieving consistent, risk-adjusted returns.
 
 ## Understanding Trading Personas
