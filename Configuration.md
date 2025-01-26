@@ -8,6 +8,8 @@ The basic strategy settings section includes parameters that define fundamental 
 
 **⚠️ IMPORTANT:** Set your Trade Limit to at least 1.6 times the Minimum Notional to ensure partial sell orders work correctly. If the partial sell amount is below the Minimum Notional, the order will fail, and you’ll see warning messages in both the console and trading interface.
 
+Calculating your Trade Limit is explain the the [FAQ's](https://github.com/quantatrading/Quanta-starSignal/wiki/FAQ:-General#how-much-capital-should-i-use-as-the-trade-limit).
+
 - **Trade Limit (`TRADE_LIMIT`) - Default: 0**
   - **Purpose**: Specifies the amount of the base asset to be used on each trade, allowing traders to control the size of their positions.
   - **Impact**: Adjusting the trade limit affects the capital allocation per trade, influencing the potential profit or loss per transaction. Higher limits allow for larger positions but increase risk exposure, while lower limits reduce risk but may limit profit potential.
