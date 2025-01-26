@@ -26,7 +26,7 @@ The basic strategy settings section includes parameters that define fundamental 
 
 ## Safety Settings
 
-The safety settings section comprises configurations related to risk management and trade safety. Traders can enable or disable trend protection, safe trade, and full sell-only mode. These settings help traders mitigate risks associated with unfavorable market conditions, ensuring that buy orders are executed only during bullish trends, below break-even prices, or with the option to sell the entire quote balance during downtrends. By utilising these safety features, traders can enhance the resilience of their trading strategy and protect capital from potential losses.
+The safety settings section comprises of configurations related to risk management and trade safety. Traders can enable or disable trend protection and capital limits for soft reductions. These settings help traders mitigate risks associated with unfavorable market conditions, ensuring that buy orders are executed only during bullish trends and capital is protected. By utilising these safety features, traders can enhance the resilience of their trading strategy and protect capital from potential losses.
 
 - **Trend Protection (`TREND_PROTECTION`) - Default: false**
   - **Purpose**: Enables or disables trend protection, allowing the algorithm to avoid buying in bearish market conditions.
