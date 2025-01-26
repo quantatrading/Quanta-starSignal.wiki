@@ -50,10 +50,6 @@ Every trader approaches the digital currency market with unique goals, risk tole
 
 By identifying your trading persona, you can select the most effective trading style—whether it's the rapid precision of a Scalper, the balanced approach of a Day Trader, the patience of a Swing Trader, or the long-term focus of a Position Trader. Understanding these personas helps optimise the algorithm’s settings, ensuring your strategy aligns with your financial goals and market behaviour. 
 
-Recognising your trading persona is the first step in building a strategy that works for you.
-
-## TRADE_TYPES
-
 Quanta starSignal offers four distinct **TRADE_TYPES** that adapt the algorithm to suit different trading styles. Each type focuses on a unique trading timeframe and trading approach, allowing traders to align the strategy with their goals and market conditions.
 
 ---
@@ -112,32 +108,3 @@ Beyond the core trading functions, starSignal provides additional settings to pe
 **Example of verbose logging, outputting detailed information in console for headless operation or diagnostics.**
 
 By configuring these settings, traders can customise their trading experience to align perfectly with their financial goals, risk tolerance, and market conditions. This flexibility makes Quanta starSignal a powerful tool in your trading kit, enabling both novice and experienced traders to navigate the complexities of cryptocurrency markets with greater confidence and control.
-
-
-
-# Quanta starSignal
-## Quick Links
-- [Home](https://github.com/quantatrading/Quanta-starSignal/wiki)
-- [Getting Started](https://github.com/quantatrading/Quanta-starSignal/wiki/Getting-Started)
-- [How starSignal Works](https://github.com/quantatrading/Quanta-starSignal/wiki/How-starSignal-Works)
-
-## Detailed Resources
-- [Configuring starSignal](https://github.com/quantatrading/Quanta-starSignal/wiki/Configuration)
-- [Tuning starSignal](https://github.com/quantatrading/Quanta-starSignal/wiki/Algorithm-Tuning)
-- [starSignal Metrics](https://github.com/quantatrading/Quanta-starSignal/wiki/Algorithm-Metrics)
-
-## Issues & Work In Progress
-- [Raise Issue or Feature](https://github.com/quantatrading/Quanta-starSignal/issues)
-- [View Work In Progress](https://github.com/users/quantatrading/projects/2)
-
-## FAQ & Terms
-- [General FAQ](https://github.com/quantatrading/Quanta-starSignal/wiki/FAQ:-General)
-- [Terms](https://github.com/quantatrading/Quanta-starSignal/wiki/Terms)
-
-## Gunbot Trading Platform
-- [Gunbot](https://www.gunbot.com)
-- [Documentation](https://www.gunbot.com/support/docs/)
-
-## Coming Soon
-- [TradingView Backtesting](https://github.com/quantatrading/Quanta-starSignal/wiki/TradingView-Backtesting)
-- [Algorithm Visualisation](https://github.com/quantatrading/Quanta-starSignal/wiki/Algorithm-Visualisation)
