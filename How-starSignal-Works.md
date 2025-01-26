@@ -84,7 +84,7 @@ Quanta starSignal offers four distinct **TRADE_TYPES** that adapt the algorithm 
 
 ## Profit Taking
 
-starSignal uses statisitical measurement to create profit floors for both partial and full sells. This removed the arbitraty x% above break even and aligns targets to actual market performance increasing statistical edge of closing the position in profit at the right time
+starSignal uses statistical measurement to create profit floors for both partial and full sells. This removed the arbitrary x% above break even and aligns targets to actual market performance increasing statistical edge of closing the position in profit at the right time
 
 ## Miscellaneous Settings for Enhanced Control
 
