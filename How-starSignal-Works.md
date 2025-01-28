@@ -39,49 +39,62 @@ The sell decision-making process also incorporates risk management metrics, such
 By basing its trading logic on mathematical and statistical principles, the algorithm reduces the impact of emotions and biases in trading. It provides a systematic, repeatable approach that can adapt to various market conditions, ensuring traders benefit from data-driven decision-making. The maths behind buy and sell signals is what makes Quanta's algorithm a powerful tool for achieving consistent, risk-adjusted returns.
 
 ## Understanding Trading Persona's
-
 Every trader approaches the digital currency market with unique goals, risk tolerance, and wallet balance. **Trading Personas** are essential for aligning a strategy with these individual characteristics, ensuring the approach fits the trader's style and preferences. Whether you're aiming for quick profits, steady daily returns, or long-term growth, your trading persona influences the decisions you make and the tools you use. Timecales in algorithmic periods very different to trading timeframes in traditional trading methodologies as and such, starSignal focuses on algorithmic timeframes.
 
 By identifying your trading persona, you can select the most effective trading style—whether it's the rapid precision of a Scalper, the balanced approach of a Day Trader, the patience of a Swing Trader, or the long-term focus of a Position Trader. Understanding these personas helps optimise the algorithm’s settings, ensuring your strategy aligns with your financial goals and market behaviour.
 
 Quanta starSignal offers four distinct **TRADE_TYPES** that adapt the algorithm to suit different trading styles. Each type focuses on a unique trading timeframe and trading approach, allowing traders to align the strategy with their goals and market conditions.
 
----
-
 ### **1. Scalper**
 - **What it is**: A fast-paced trading style designed for capturing quick profits from small price movements.
 - **How it works**: The algorithm uses the shortest timeframe (`PERIOD: 1`), allowing it to respond almost instantly to changes in the market. It prioritises frequent trades and small profit margins, making it effective in highly volatile or actively traded markets.
 - **Impact on performance**: Scalper maximises trade frequency and attempts to profit from rapid price fluctuations. While it can generate multiple small gains, it also increases exposure to fees and the potential for losses in choppy or illiquid markets.
-
----
 
 ### **2. Day Trader**
 - **What it is**: A balanced trading style that targets trends forming within a single day.
 - **How it works**: The algorithm operates on a slightly longer timeframe (`PERIOD: 5`), focusing on capturing steady price movements over several hours. This timeframe allows it to avoid noise from very short-term fluctuations while still being responsive to intraday trends.
 - **Impact on performance**: Day Trader strikes a balance between trade frequency and profitability. It is versatile, adapting well to both volatile and stable market conditions, and is ideal for traders who monitor markets throughout the day but prefer fewer trades than scalping.
 
----
-
 ### **3. Swing Trader**
 - **What it is**: A medium-term trading style aimed at profiting from price swings over multiple days.
 - **How it works**: The algorithm extends its timeframe to a moderate level (`PERIOD: 15`), enabling it to evaluate larger trends and filter out short-term noise. This approach is suited to markets with clear directional movements over days rather than hours.
 - **Impact on performance**: Swing Trader trades less frequently but targets larger profits per trade. It performs well in trending markets and reduces the need for constant monitoring, making it a good option for traders who prefer a hands-off approach.
-
----
 
 ### **4. Position Trader**
 - **What it is**: A long-term strategy designed to capture major trends over weeks or months.
 - **How it works**: The algorithm operates on the longer algorithmic timeframe (`PERIOD: 60`), focusing on big-picture market movements. This approach avoids reacting to minor fluctuations, aiming to maximise gains from sustained trends.
 - **Impact on performance**: Position Trader trades infrequently, making it less active but highly focused on capturing significant profits over time. It is ideal for markets with strong, consistent trends and for traders who prioritise long-term growth over frequent activity.
 
----
+## How Soft Reduction Works in starSignal
+**Soft Reduction** is a key feature in starSignal designed to manage your capital and reduce risk when your allocated capital exceeds a predefined limit. It helps ensure that your trading strategy doesn’t overcommit to a single position, preserving funds for future opportunities and minimising potential losses.
+
+When the total capital invested in a trading pair exceeds the set `MAX_CAPITAL_LIMIT`, the algorithm initiates Soft Reduction. This process aims to gradually reduce your exposure to the position, prioritising capital preservation over profitability. Instead of trying to sell the entire position immediately, which could lead to poor execution or significant losses, Soft Reduction works more strategically.
+
+Here’s how it works:
+1. **Triggering Condition**: Soft Reduction activates only when your capital invested in a specific trading pair surpasses the maximum capital threshold you’ve set (`MAX_CAPITAL_LIMIT`). For example, if you’ve set the limit at $1,000 and your investment grows to $1,050, Soft Reduction begins.
+
+2. **Gradual Sell-Off**: The algorithm evaluates the market conditions and strategically reduces your position size by selling a portion of the assets. This isn’t done all at once; it’s designed to minimise market impact and avoid driving the price down further.
+
+3. **Prioritising Risk Over Profit**: During Soft Reduction, the algorithm may sell portions of the position even at a slight loss. The goal is to free up capital quickly while still attempting to secure the best possible price given the market conditions.
+
+4. **Automatic Rebalancing**: As the position size reduces, your capital allocation returns closer to the intended balance. Once the investment drops below the capital limit, the algorithm stops the reduction process and resumes normal trading operations.
+
+### **Why Soft Reduction Is Important**
+Soft Reduction ensures that your trading strategy stays within your risk tolerance. Overexposure to a single position can lead to significant losses if the market turns unfavourable. By automatically reducing your position size, Soft Reduction:
+
+- Protects your capital from excessive risk.
+- Prevents over-allocation in volatile or declining markets.
+- Ensures you always have funds available for other trading opportunities.
+
+### **When Should You Adjust the Capital Limit?**
+The effectiveness of Soft Reduction depends on setting an appropriate `MAX_CAPITAL_LIMIT` that aligns with your risk profile and trading goals. If you’re a conservative trader, you may set a lower limit to ensure minimal exposure. If you’re more aggressive, you might opt for a higher limit, but keep in mind the increased risk.
+
+By using Soft Reduction, starSignal empowers you to maintain better control over your portfolio, ensuring that your capital is managed prudently while still allowing for profitable trading opportunities.
 
 ## Profit Taking
-
 starSignal uses statistical measurement to create profit floors for both partial and full sells. This removes the arbitrary x% above break even and aligns targets to actual market performance increasing the statistical edge of closing the position in profit at the right time
 
 ## Miscellaneous Settings for Enhanced Control
-
 Beyond the core trading functions, starSignal provides additional settings to personalise your trading experience:
 
 - **Enable/Disable Trades (`BUY_ENABLED` and `SELL_ENABLED`)**: Sometimes, you might want to pause buying or selling; toggling these lets you do that without altering your other settings.
