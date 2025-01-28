@@ -22,7 +22,7 @@ Profit metrics provide a clear representation of the strategy’s financial outc
 - **Impact**: Enables traders to assess overall performance at a glance, facilitating strategic adjustments and goal alignment.
 
 ## Performance Metrics
-Performance metrics assess the efficiency and effectiveness of the strategy in generating returns. Metrics such as Daily Profit per $1,000 (DP1K) and its adjusted counterpart (DP1K - Adj) offer standardised views of daily performance, while Compound Annual Growth Rate (CAGR) and its adjusted version provide a long-term measure of profitability. Monthly and yearly earnings projections further aid traders in understanding the sustainability and growth potential of their strategy.
+Performance metrics assess the efficiency and effectiveness of the strategy in generating returns. Metrics such as Daily Profit per $1,000 (DP1k) and its adjusted counterpart (DP1k - Adj) offer standardised views of daily performance, while Compound Annual Growth Rate (CAGR) and its adjusted version provide a long-term measure of profitability. Monthly and yearly earnings projections further aid traders in understanding the sustainability and growth potential of their strategy.
 
 ### Daily Profit per $1,000 (DP1k)
 - **Value**: `DP1k`
