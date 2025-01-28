@@ -8,117 +8,112 @@ Profit metrics provide a clear representation of the strategy’s financial outc
 
 ### Realised Profit
 - **Value**: `Realised Profit`
-- **Purpose**: Represents the net gain secured from selling the quote asset back to the base asset above its cost basis, including fees.
-- **Impact**: Reflects closed trade profitability. Positive values indicate effective trading execution and realised financial gains.
+- **Purpose**: Represents the net gain secured from selling the quote asset back to the base asset above its cost basis, accounting for all associated fees.
+- **Impact**: Demonstrates the effectiveness of closed trades, helping traders evaluate profitability and adjust their strategy accordingly.
 
 ### Unrealised Profit
 - **Value**: `Unrealised Profit`
-- **Purpose**: Shows the potential gains or losses on the current open position, based on the difference between the current price and the average cost of open assets.
-- **Impact**: Helps monitor the value of open positions, assisting traders in deciding whether to hold or sell.
+- **Purpose**: Reflects the potential gains or losses on open positions, calculated by comparing the current price with the average acquisition cost of the asset.
+- **Impact**: Offers visibility into the value of ongoing trades, guiding traders in deciding whether to hold or exit based on market conditions.
 
 ### Total Profit
 - **Value**: `Total Profit`
-- **Purpose**: Combines realised and unrealised profits to provide an overall measure of the strategy's profitability.
-- **Impact**: Gives traders a clear view of total performance, informing strategic adjustments.
+- **Purpose**: Combines realised and unrealised profits to provide a complete measure of the strategy’s profitability.
+- **Impact**: Enables traders to assess overall performance at a glance, facilitating strategic adjustments and goal alignment.
 
 ## Performance Metrics
 Performance metrics assess the efficiency and effectiveness of the strategy in generating returns. Metrics such as Daily Profit per $1,000 (DP1K) and its adjusted counterpart (DP1K - Adj) offer standardised views of daily performance, while Compound Annual Growth Rate (CAGR) and its adjusted version provide a long-term measure of profitability. Monthly and yearly earnings projections further aid traders in understanding the sustainability and growth potential of their strategy.
 
-### **Daily Profit per $1,000 (DP1K)**
+### Daily Profit per $1,000 (DP1K)
 - **Value**: `DP1k`
-- **Purpose**: Measures the realised profit generated daily for every $1,000 of average capital utilised.
-- **Impact**: Provides a straightforward and standardised benchmark for daily performance, enabling traders to evaluate profitability and refine their strategies.
+- **Purpose**: Calculates the daily realised profit generated for every $1,000 of average capital actively utilised.
+- **Impact**: Provides a standardised benchmark for evaluating daily performance, helping traders refine their strategy to maximise efficiency.
 
-### **Adjusted Daily Profit per $1,000 (DP1K - Adj)**
+### Adjusted Daily Profit per $1,000 (DP1K - Adj)
 - **Value**: `DP1k (Adj)`
-- **Purpose**: Normalises the realised profit generated daily for $1,000 of average capital utilised, adjusted for the actual average capital utilised.
-- **Impact**: Offers a more accurate performance measure by factoring in actual capital usage, enabling traders to better understand strategy efficiency.
+- **Purpose**: Adjusts the Daily Profit per $1,000 metric by factoring in the actual average capital utilised during the trading period.
+- **Impact**: Offers a more accurate performance evaluation, enabling traders to align their expectations with actual capital deployment.
 
-### **Compound Annual Growth Rate (CAGR)**
+### Compound Annual Growth Rate (CAGR)
 - **Value**: `CAGR`
-- **Purpose**: Reflects the annualised return based on realised profits from trading. This calculation considers all closed trades, including fees, to deliver a precise measure of long-term performance.
-- **Impact**: Helps traders assess the sustainability and overall effectiveness of their strategy over time.
+- **Purpose**: Reflects the annualised return from realised profits over the trading period, accounting for all closed trades and fees.
+- **Impact**: Helps traders assess the strategy’s long-term viability and sustainability, enabling better planning for growth.
 
-### **Adjusted Compound Annual Growth Rate (CAGR - Adj)**
+### Adjusted Compound Annual Growth Rate (CAGR - Adj)
 - **Value**: `CAGR (Adj)`
-- **Purpose**: Provides a forward-looking measure of performance by incorporating realised profits, unrealised profit or loss on open positions, and the maximum capital utilised. This metric calculates the annualised return, combining realised and unrealised performance for a comprehensive growth outlook.
-- **Impact**: Equips traders with a holistic view of the strategy's current and potential growth, supporting informed decision-making.
+- **Purpose**: Incorporates realised profits, unrealised gains or losses, and maximum capital utilised to provide a holistic view of potential annual growth.
+- **Impact**: Equips traders with a comprehensive understanding of the strategy’s current performance and future potential.
 
-### **Earnings (Monthly)**
+### Earnings (Monthly)
 - **Value**: `Earnings (Mth)`
-- **Purpose**: Estimates the total realised profit generated over a month based on the current Adjusted Daily Profit per $1,000 (DP1K (Adj)) of average capital utilised.
-- **Impact**: Gives traders a projected view of monthly returns, useful for planning and performance evaluation.
+- **Purpose**: Estimates the realised profit generated over a month based on the current Adjusted Daily Profit per $1,000 (DP1K - Adj).
+- **Impact**: Offers traders a short-term profitability forecast, aiding in financial planning and target-setting.
 
-### **Earnings (Yearly)**
+### Earnings (Yearly)
 - **Value**: `Earnings (Yr)`
-- **Purpose**: Estimates the total realised profit generated over a year based on the current Adjusted Daily Profit per $1,000 (DP1K (Adj)) of average capital utilised.
-- **Impact**: Provides a long-term projection of profitability, aiding traders in strategic planning and setting realistic expectations.
+- **Purpose**: Projects the realised profit over a year using the current Adjusted Daily Profit per $1,000 (DP1K - Adj).
+- **Impact**: Provides a long-term profitability outlook, supporting goal-setting and strategic development.
 
 ## Risk Metrics
 Risk metrics focus on capital allocation and exposure, providing insight into how effectively the strategy manages risk. Metrics such as Average Capital Used and Maximum Capital Used highlight resource utilisation, while settings like Trend Protection and Soft Reducing ensure the strategy adapts to market conditions to preserve capital. These metrics allow traders to align their risk tolerance with the strategy’s operational behaviour.
 
-### **Average Capital Used**
+### Average Capital Used
 - **Value**: `Avg Cap Used`
-- **Purpose**: Represents the average amount of capital actively utilised during the trading period. This metric highlights how efficiently the strategy is allocating funds to execute trades and generate returns.
-- **Impact**: Offers insight into the consistency of capital deployment, helping traders evaluate whether their strategy is effectively utilising available resources to maximise profitability.
+- **Purpose**: Represents the average amount of capital actively utilised during the trading period.
+- **Impact**: Allows traders to evaluate how consistently capital is deployed, ensuring resources are effectively allocated to maximise returns.
 
 ### Trend Protection
 - **Value**: `Trend Protection`
 - **Purpose**: Prevents buying during a macro downtrend, determined by the relationship between the price and SMA200 on the H4 timeframe.
 - **Impact**: Reduces the likelihood of entering trades in unfavourable market conditions, aligning trades with positive trends.
 
-### **Maximum Capital Used**
+### Maximum Capital Used
 - **Value**: `Max Cap Used`
-- **Purpose**: Reflects the highest level of capital exposure during the trading period. This metric provides a snapshot of the peak capital deployed by the strategy, offering insight into the risk and capacity utilisation.
-- **Impact**: Helps traders assess the strategy's risk tolerance by understanding the maximum capital committed at any point. This enables them to refine capital allocation limits and ensure the strategy aligns with their overall risk management goals.
+- **Purpose**: Reflects the peak capital exposure during the trading period, showing the highest level of investment at any point.
+- **Impact**: Enables traders to understand their risk tolerance and refine capital allocation strategies to align with their overall goals.
 
 ### Capital Cost
 - **Value**: `Capital Cost`
-- **Purpose**: Indicates the total amount currently invested in the trading asset.
-- **Impact**: Provides a clear understanding of capital allocation and exposure.
+- **Purpose**: Indicates the total capital currently invested in the trading asset, calculated based on the asset balance and unit cost.
+- **Impact**: Offers a clear picture of capital allocation, enabling traders to monitor and manage their exposure effectively.
 
 ### Soft Reducing
 - **Value**: `Soft Reducing`
-- **Purpose**: Triggers when invested capital exceeds a predefined limit, allowing for a controlled reduction of positions.
-- **Impact**: Ensures capital is not overexposed, managing risk even if reductions incur losses.
+- **Purpose**: Automatically reduces position sizes when capital usage exceeds a predefined limit, prioritising risk management.
+- **Impact**: Protects traders from overexposure by gradually reducing investments, even if minor losses occur during the adjustment.
 
 ### Capital Pressure
 - **Value**: `Capital Pressure`
-- **Purpose**: Shows the percentage of allocated capital used for investments.
-- **Impact**: Helps assess over-allocation risks, promoting better capital management.
+- **Purpose**: Reflects the percentage of allocated capital actively used for trading, indicating utilisation efficiency.
+- **Impact**: Helps traders avoid over-allocation, promoting balanced resource usage and mitigating risk.
 
 ## Partial Sell Metrics
 Partial sell metrics offer a granular view of profitability management by enabling traders to execute profitable partial sell orders. Metrics such as Active, Amount, Rate, Distance, and NPU help traders assess market conditions and the feasibility of partial sell strategies. This ensures controlled risk management while maximising profitability, even during volatile market conditions.
 
 ### Active
 - **Value**: `Active`
-- **Purpose**: Indicates whether partial sell functionality is enabled and conditions are met.
-- **Impact**: Ensures profitable partial sell execution when the market conditions align with the strategy.
+- **Purpose**: Indicates whether the partial sell functionality is enabled and conditions for execution are met.
+- **Impact**: Ensures traders can take advantage of profitable partial sell opportunities while managing exposure.
 
 ### Amount
 - **Value**: `Amount`
-- **Purpose**: Reflects the quantity of units eligible for profitable partial sell.
-- **Impact**: Assists in optimising trade size, reducing risk while realising profits.
+- **Purpose**: Represents the quantity of units eligible for a profitable partial sell.
+- **Impact**: Helps traders optimise trade sizes, balancing risk and profit-taking effectively.
 
 ### Rate
 - **Value**: `Rate`
-- **Purpose**: Indicates whether the current market price aligns with partial sell targets.
-- **Impact**: Helps identify opportune moments for partial sell execution.
+- **Purpose**: Displays the target price required for executing a profitable partial sell.
+- **Impact**: Informs traders about alignment with market conditions, facilitating timely decisions.
 
 ### Distance
 - **Value**: `Distance`
-- **Purpose**: Represents the percentage gap between the current price and the partial sell target.
-- **Impact**: Informs traders of proximity to profit-taking opportunities.
+- **Purpose**: Measures the percentage gap between the current price and the partial sell target.
+- **Impact**: Keeps traders aware of proximity to profit targets, enhancing decision-making precision.
 
 ### NPU (Profitable Units)
 - **Value**: `NPU`
-- **Purpose**: Quantifies the amount of profitable units that can be sold below the unit cost.
-- **Impact**: Ensures trades align with profitability goals, even in challenging market conditions.
-
-### Rate
-- **Value**: `Rate`
-- **Purpose**: Represents the unit cost rate of the potential partial sell.
-- **Impact**: Informs traders of price relative to the required partial sell rate.
+- **Purpose**: Quantifies the number of units that can be sold profitably under current market conditions.
+- **Impact**: Ensures partial sell decisions align with profitability goals, even in volatile markets.
 
 ## Pressure and Market Indicators
 Pressure and market indicators provide real-time insights into market dynamics, guiding traders on entry and exit points. Metrics like Buy Signal, Sell Signal, Buy Pressure, and Sell Pressure help evaluate market sentiment, while Cumulative Buy Pressure (Cumulative BP) and Cumulative Sell Pressure (Cumulative SP) offer broader views of market strength. These indicators empower traders to align their strategies with prevailing market conditions for optimal outcomes.
