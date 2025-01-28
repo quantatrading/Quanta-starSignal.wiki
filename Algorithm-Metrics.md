@@ -24,12 +24,12 @@ Profit metrics provide a clear representation of the strategy’s financial outc
 ## Performance Metrics
 Performance metrics assess the efficiency and effectiveness of the strategy in generating returns. Metrics such as Daily Profit per $1,000 (DP1K) and its adjusted counterpart (DP1K - Adj) offer standardised views of daily performance, while Compound Annual Growth Rate (CAGR) and its adjusted version provide a long-term measure of profitability. Monthly and yearly earnings projections further aid traders in understanding the sustainability and growth potential of their strategy.
 
-### Daily Profit per $1,000 (DP1K)
+### Daily Profit per $1,000 (DP1k)
 - **Value**: `DP1k`
 - **Purpose**: Calculates the daily realised profit generated for every $1,000 of average capital actively utilised.
 - **Impact**: Provides a standardised benchmark for evaluating daily performance, helping traders refine their strategy to maximise efficiency.
 
-### Adjusted Daily Profit per $1,000 (DP1K - Adj)
+### Adjusted Daily Profit per $1,000 (DP1k - Adj)
 - **Value**: `DP1k (Adj)`
 - **Purpose**: Adjusts the Daily Profit per $1,000 metric by factoring in the actual average capital utilised during the trading period.
 - **Impact**: Offers a more accurate performance evaluation, enabling traders to align their expectations with actual capital deployment.
@@ -46,12 +46,12 @@ Performance metrics assess the efficiency and effectiveness of the strategy in g
 
 ### Earnings (Monthly)
 - **Value**: `Earnings (Mth)`
-- **Purpose**: Estimates the realised profit generated over a month based on the current Adjusted Daily Profit per $1,000 (DP1K - Adj).
+- **Purpose**: Estimates the realised profit generated over a month based on the current Adjusted Daily Profit per $1,000 (DP1k - Adj).
 - **Impact**: Offers traders a short-term profitability forecast, aiding in financial planning and target-setting.
 
 ### Earnings (Yearly)
 - **Value**: `Earnings (Yr)`
-- **Purpose**: Projects the realised profit over a year using the current Adjusted Daily Profit per $1,000 (DP1K - Adj).
+- **Purpose**: Projects the realised profit over a year using the current Adjusted Daily Profit per $1,000 (DP1k - Adj).
 - **Impact**: Provides a long-term profitability outlook, supporting goal-setting and strategic development.
 
 ## Risk Metrics
