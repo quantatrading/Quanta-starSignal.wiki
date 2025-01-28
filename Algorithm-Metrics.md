@@ -1,12 +1,10 @@
 # Quanta starSignal Sidebar Metrics
-
 This document provides a comprehensive overview of the sidebar metrics and operational indicators used in the Quanta starSignal trading strategy. Each section of the document details specific financial metrics, performance and risk metrics, volume and exposure metrics, sidebar signals, and additional operational metrics. It outlines the value, purpose, and impact of each metric and indicator, equipping traders with crucial insights into how each component contributes to the overall effectiveness of the trading strategy. These detailed descriptions ensure traders understand the implications of these metrics on their trading decisions, optimising strategy execution and risk management.
 
 The structured approach of the documentation helps traders grasp the complex interactions and dependencies within the trading environment facilitated by the Quanta starSignal. By offering a deep dive into operational metrics such as refresh speed, code processing times, and the timing of API calls, the document highlights the strategy’s operational efficiency and responsiveness. This clarity aids traders in maximising their use of the platform, ensuring that they are making informed decisions based on the latest market data and the strategic insights provided by the comprehensive array of trading metrics and indicators.
 
----
-
-## Financial Metrics
+## Profit Metrics
+Profit metrics provide a clear representation of the strategy’s financial outcomes. They include realised profit, which reflects gains secured from closed trades, unrealised profit, indicating potential gains or losses from open positions, and total profit, which combines both. These metrics help traders evaluate overall performance, track profitability trends, and make informed adjustments to their trading approach.
 
 ### Realised Profit
 - **Value**: `Realised Profit`
@@ -23,39 +21,56 @@ The structured approach of the documentation helps traders grasp the complex int
 - **Purpose**: Combines realised and unrealised profits to provide an overall measure of the strategy's profitability.
 - **Impact**: Gives traders a clear view of total performance, informing strategic adjustments.
 
----
+## Performance Metrics
+Performance metrics assess the efficiency and effectiveness of the strategy in generating returns. Metrics such as Daily Profit per $1,000 (DP1K) and its adjusted counterpart (DP1K - Adj) offer standardised views of daily performance, while Compound Annual Growth Rate (CAGR) and its adjusted version provide a long-term measure of profitability. Monthly and yearly earnings projections further aid traders in understanding the sustainability and growth potential of their strategy.
 
-## Safety Metrics
+### **Daily Profit per $1,000 (DP1K)**
+- **Value**: `DP1k`
+- **Purpose**: Measures the realised profit generated daily for every $1,000 of average capital utilised.
+- **Impact**: Provides a straightforward and standardised benchmark for daily performance, enabling traders to evaluate profitability and refine their strategies.
 
-### Full Sell
-- **Value**: `Full Sell`
-- **Purpose**: Allows the strategy to sell all holdings when the profit target is reached.
-- **Impact**: Helps secure profits and manage portfolio capital exposure effectively.
+### **Adjusted Daily Profit per $1,000 (DP1K - Adj)**
+- **Value**: `DP1k (Adj)`
+- **Purpose**: Normalises the realised profit generated daily for $1,000 of average capital utilised, adjusted for the actual average capital utilised.
+- **Impact**: Offers a more accurate performance measure by factoring in actual capital usage, enabling traders to better understand strategy efficiency.
+
+### **Compound Annual Growth Rate (CAGR)**
+- **Value**: `CAGR`
+- **Purpose**: Reflects the annualised return based on realised profits from trading. This calculation considers all closed trades, including fees, to deliver a precise measure of long-term performance.
+- **Impact**: Helps traders assess the sustainability and overall effectiveness of their strategy over time.
+
+### **Adjusted Compound Annual Growth Rate (CAGR - Adj)**
+- **Value**: `CAGR (Adj)`
+- **Purpose**: Provides a forward-looking measure of performance by incorporating realised profits, unrealised profit or loss on open positions, and the maximum capital utilised. This metric calculates the annualised return, combining realised and unrealised performance for a comprehensive growth outlook.
+- **Impact**: Equips traders with a holistic view of the strategy's current and potential growth, supporting informed decision-making.
+
+### **Earnings (Monthly)**
+- **Value**: `Earnings (Mth)`
+- **Purpose**: Estimates the total realised profit generated over a month based on the current Adjusted Daily Profit per $1,000 (DP1K (Adj)) of average capital utilised.
+- **Impact**: Gives traders a projected view of monthly returns, useful for planning and performance evaluation.
+
+### **Earnings (Yearly)**
+- **Value**: `Earnings (Yr)`
+- **Purpose**: Estimates the total realised profit generated over a year based on the current Adjusted Daily Profit per $1,000 (DP1K (Adj)) of average capital utilised.
+- **Impact**: Provides a long-term projection of profitability, aiding traders in strategic planning and setting realistic expectations.
+
+## Risk Metrics
+Risk metrics focus on capital allocation and exposure, providing insight into how effectively the strategy manages risk. Metrics such as Average Capital Used and Maximum Capital Used highlight resource utilisation, while settings like Trend Protection and Soft Reducing ensure the strategy adapts to market conditions to preserve capital. These metrics allow traders to align their risk tolerance with the strategy’s operational behaviour.
+
+### **Average Capital Used**
+- **Value**: `Avg Cap Used`
+- **Purpose**: Represents the average amount of capital actively utilised during the trading period. This metric highlights how efficiently the strategy is allocating funds to execute trades and generate returns.
+- **Impact**: Offers insight into the consistency of capital deployment, helping traders evaluate whether their strategy is effectively utilising available resources to maximise profitability.
 
 ### Trend Protection
 - **Value**: `Trend Protection`
 - **Purpose**: Prevents buying during a macro downtrend, determined by the relationship between the price and SMA200 on the H4 timeframe.
 - **Impact**: Reduces the likelihood of entering trades in unfavourable market conditions, aligning trades with positive trends.
 
-### Safe Mode
-- **Value**: `Safe Mode`
-- **Purpose**: Restricts all buy orders to prices below the current break-even cost.
-- **Impact**: Limits risk by ensuring purchases are made at favourable prices, protecting against potential losses.
-
-### Auto Profit Target
-- **Value**: `Auto Profit Tgt`
-- **Purpose**: Dynamically adjusts the sell target floor based on market volatility to secure profits.
-- **Impact**: Enhances adaptability and optimises profitability in changing market conditions.
-
-### Partial Sell
-- **Value**: `Partial Sell`
-- **Purpose**: Enables the sale of profitable units below the unit cost to reduce exposure.
-- **Impact**: Helps manage risk by incrementally reducing position size in unfavourable conditions.
-
-### Auto Partial Target
-- **Value**: `Auto Partial Tgt`
-- **Purpose**: Dynamically calculates partial sell profit targets floors.
-- **Impact**: Improves partial sell efficiency, increasing profitability in volatile markets.
+### **Maximum Capital Used**
+- **Value**: `Max Cap Used`
+- **Purpose**: Reflects the highest level of capital exposure during the trading period. This metric provides a snapshot of the peak capital deployed by the strategy, offering insight into the risk and capacity utilisation.
+- **Impact**: Helps traders assess the strategy's risk tolerance by understanding the maximum capital committed at any point. This enables them to refine capital allocation limits and ensure the strategy aligns with their overall risk management goals.
 
 ### Capital Cost
 - **Value**: `Capital Cost`
@@ -72,9 +87,8 @@ The structured approach of the documentation helps traders grasp the complex int
 - **Purpose**: Shows the percentage of allocated capital used for investments.
 - **Impact**: Helps assess over-allocation risks, promoting better capital management.
 
----
-
 ## Partial Sell Metrics
+Partial sell metrics offer a granular view of profitability management by enabling traders to execute profitable partial sell orders. Metrics such as Active, Amount, Rate, Distance, and NPU help traders assess market conditions and the feasibility of partial sell strategies. This ensures controlled risk management while maximising profitability, even during volatile market conditions.
 
 ### Active
 - **Value**: `Active`
@@ -106,9 +120,8 @@ The structured approach of the documentation helps traders grasp the complex int
 - **Purpose**: Represents the unit cost rate of the potential partial sell.
 - **Impact**: Informs traders of price relative to the required partial sell rate.
 
----
-
 ## Pressure and Market Indicators
+Pressure and market indicators provide real-time insights into market dynamics, guiding traders on entry and exit points. Metrics like Buy Signal, Sell Signal, Buy Pressure, and Sell Pressure help evaluate market sentiment, while Cumulative Buy Pressure (Cumulative BP) and Cumulative Sell Pressure (Cumulative SP) offer broader views of market strength. These indicators empower traders to align their strategies with prevailing market conditions for optimal outcomes.
 
 ### Buy Signal
 - **Value**: `Buy Signal`
@@ -155,9 +168,8 @@ The structured approach of the documentation helps traders grasp the complex int
 - **Purpose**: Aggregates sell pressure values across the specified period length to measure overall selling strength.
 - **Impact**: Assists in evaluating long-term selling trends, enabling traders to anticipate potential downtrends and manage risk effectively.
 
----
-
 ## Operational Metrics
+Operational metrics highlight the strategy’s efficiency and responsiveness. Metrics such as Refresh Speed and Code Proc Time measure system performance, while Last API Call ensures traders operate with the most recent market data. These indicators help maintain the smooth operation of the strategy, supporting timely and accurate decision-making.
 
 ### Refresh Speed
 - **Value**: `Refresh Speed`
