@@ -34,15 +34,15 @@ Performance metrics assess the efficiency and effectiveness of the strategy in g
 - **Purpose**: Adjusts the Daily Profit per $1,000 metric by factoring in the actual average capital utilised during the trading period.
 - **Impact**: Offers a more accurate performance evaluation, enabling traders to align their expectations with actual capital deployment.
 
-### Compound Annual Growth Rate (CAGR)
-- **Value**: `CAGR`
-- **Purpose**: Reflects the annualised return from realised profits over the trading period, accounting for all closed trades and fees.
-- **Impact**: Helps traders assess the strategy’s long-term viability and sustainability, enabling better planning for growth.
+### Annualised Return on Capital (ROC)
+- **Value**: `ROC`
+- **Purpose**: Measures the annualised return from realised profits over the trading period, based on the maximum capital utilised, accounting for all closed trades and fees.
+- **Impact**: Enables traders to evaluate the strategy’s performance and efficiency in generating returns relative to the maximum capital deployed, supporting informed decisions for long-term growth.
 
-### Adjusted Compound Annual Growth Rate (CAGR - Adj)
-- **Value**: `CAGR (Adj)`
-- **Purpose**: Incorporates realised profits, unrealised gains or losses, and maximum capital utilised to provide a holistic view of potential annual growth.
-- **Impact**: Equips traders with a comprehensive understanding of the strategy’s current performance and future potential.
+### Adjusted Annualised Return on Capital (ROC - Adj)
+- **Value**: `ROC (Adj)`
+- **Purpose**: Combines realised profits, unrealised gains or losses, and average capital utilised to offer a comprehensive annualised return metric reflecting the strategy’s overall performance.
+- **Impact**: Provides traders with a broader perspective on the strategy’s current and potential returns, aiding in assessing its effectiveness and future scalability.
 
 ### Earnings (Monthly)
 - **Value**: `Earnings (Mth)`
